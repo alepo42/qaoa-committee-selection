@@ -1,0 +1,1 @@
+This repository contains the source code and the experiments performed for the paper "Quantum-Assisted Validator Selection for Proof-of-Stake Based Blockchains", submitted DLT 2026 - 8th Distributed Ledger Technology Workshop, to be held in Pula (Italy), 4-6 June 2026
